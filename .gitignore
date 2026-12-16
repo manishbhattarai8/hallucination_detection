@@ -6,3 +6,5 @@ data/cache/
 __pycache__/
 *.egg-info/
 .pytest_cache/
+paper/
+paper.zip
